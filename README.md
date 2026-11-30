@@ -36,6 +36,6 @@
 
 <h4 align="center">
 
-[Site](https://alessandroliscio.github.io) · [Email](mailto:alessandroliscio02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alessandro-liscio-483027192/) · [GitHub](https://github.com/AlessandroLiscio) · [ORCID](https://orcid.org/0009-0001-8641-2377)
+[Site](https://alessandroliscio.github.io) · [GitHub](https://github.com/AlessandroLiscio) · [LinkedIn](https://www.linkedin.com/in/alessandro-liscio-483027192/) · [ORCID](https://orcid.org/0009-0001-8641-2377) · [Email](mailto:alessandroliscio02@gmail.com)
 
 </h4>
